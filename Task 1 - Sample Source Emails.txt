@@ -1,0 +1,20 @@
+SIMULATED SOURCE EMAILS
+From: Procurement team
+Subject: Supplier delays
+During the review period, 20 of 100 monitored items were affected. Please review and agree corrective actions.
+
+From: Planning team
+Subject: Low safety stock
+During the review period, 8 of 50 monitored items were affected. Please review and agree corrective actions.
+
+From: Quality team
+Subject: Missing certificates
+During the review period, 6 of 40 monitored items were affected. Please review and agree corrective actions.
+
+From: Logistics team
+Subject: Transport delays
+During the review period, 4 of 30 monitored items were affected. Please review and agree corrective actions.
+
+From: Planning team
+Subject: Forecast variance
+During the review period, 10 of 50 monitored items were affected. Please review and agree corrective actions.

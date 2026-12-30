@@ -1,0 +1,6 @@
+Issue,Affected,Population,Affected rate,Likelihood (1-5),Impact (1-5),Risk score,Owner,Mitigation,Target
+Supplier delays,20,100,20.0%,5,5,25,Procurement,Expedite overdue POs; qualify backup suppliers,Late POs <= 5%
+Low safety stock,8,50,16.0%,4,5,20,Planning,Replenish critical SKUs; revise reorder points,Below safety stock <= 4%
+Missing certificates,6,40,15.0%,4,4,16,Quality,Quarantine affected lots; obtain certificates,Missing certificates = 0%
+Transport delays,4,30,13.3%,3,4,12,Logistics,Agree alternate carriers and tracking alerts,Delayed shipments <= 5%
+Forecast variance,10,50,20.0%,3,3,9,Planning,Review forecast weekly with sales,Outside tolerance <= 10%
